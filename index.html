@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的静态网站 - 首页</title>
+  <!-- 引入自定义CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="container navbar-container">
+      <a href="index.html" class="navbar-brand">我的网站</a>
+      <!-- 移动端导航切换按钮 -->
+      <div class="navbar-toggle" id="navbarToggle">☰</div>
+      <!-- 导航链接 -->
+      <ul class="navbar-links" id="navbarLinks">
+        <li><a href="index.html" class="active">首页</a></li>
+        <li><a href="about.html">关于我们</a></li>
+        <li><a href="contact.html">联系方式</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- 主要内容 -->
+  <div class="container main-content">
+    <h1>欢迎来到我的纯原生静态网站</h1>
+    <p>这个网站完全使用HTML、CSS和原生JavaScript开发，没有依赖任何前端框架，轻量且易维护。</p>
+    <p>你可以点击导航栏的链接，跳转到其他静态页面。</p>
+  </div>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 我的网站 保留所有权利</p>
+    </div>
+  </footer>
+
+  <!-- 引入原生JS实现交互 -->
+  <script src="js/main.js"></script>
+</body>
+</html>
